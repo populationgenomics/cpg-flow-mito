@@ -1,7 +1,8 @@
 import json
 
-from cpg_utils import Path, config, hail_batch, to_path
 from hailtop.batch.job import BashJob
+
+from cpg_utils import Path, config, hail_batch, to_path
 
 
 def create_index_job(

@@ -5,11 +5,11 @@ Hail Batch jobs needed to call mitochondrial SNVs
 import textwrap
 
 import hailtop.batch as hb
-from cpg_flow import filetypes, resources, targets
-from cpg_utils import Path, config, hail_batch, to_path
 from hailtop.batch.job import Job
 
+from cpg_flow import filetypes, resources, targets
 from cpg_flow_mito.utils import get_control_region_intervals, get_mito_references
+from cpg_utils import Path, config, hail_batch, to_path
 
 
 def subset_cram_to_chrm(

@@ -4,8 +4,9 @@ check and registration are patched, so neither Metamist nor storage is contacted
 
 import json
 
-from cpg_flow_mito.scripts import create_mitoreport_analyses as cma
 import pytest
+
+from cpg_flow_mito.scripts import create_mitoreport_analyses as cma
 from metamist.graphql import gql, validate
 
 REPORT = 'gs://cpg-ds-main-web/mito/mitoreport-{sg}/index.html'

@@ -2,8 +2,9 @@
 general tasks using bcftools in a pipeline context
 """
 
-from cpg_utils import Path, config, hail_batch
 from hailtop.batch.job import BashJob
+
+from cpg_utils import Path, config, hail_batch
 
 
 def naive_merge_vcfs(

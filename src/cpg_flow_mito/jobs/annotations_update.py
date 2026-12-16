@@ -1,5 +1,6 @@
-from cpg_utils import Path, config, hail_batch
 from hailtop.batch.job import BashJob
+
+from cpg_utils import Path, config, hail_batch
 
 
 def download_latest_annotations(output_path: Path, job_attrs: dict[str, str]):
