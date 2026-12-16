@@ -44,15 +44,16 @@ ANALYSIS_TYPE = 'mitoreport'
 
 logger = logging.getLogger(__name__)
 
-SEQUENCING_TYPES = ('genome', 'exome')
+# currently this only operates on Genomes
+SEQUENCING_TYPES = ('genome',)
 
 # every active short-read SG of one type in a project, with its active mitoreport analyses
 PROJECT_SGS_QUERY = """
 query ProjectSgMitoreports($project: String!, $seq_type: String!) {
     project(name: $project) {
-        sequencingGroups(type: {eq: $seq_type}, technology: {eq: "short-read"}, activeOnly: {eq: true}) {
+        sequencingGroups(type: {eq: $seq_type}, technology: {eq: "short-read"}) {
             id
-            analyses(type: {eq: "mitoreport"}, active: {eq: true}) {
+            analyses(type: {eq: "mitoreport"}) {
                 id
             }
         }
