@@ -87,7 +87,7 @@ def bucket(project: str, suffix: str = '') -> str:
     cpg-<dataset>-test<suffix> for a <dataset>-test project. suffix is '' (main), '-analysis' or '-web'.
     """
     if project.endswith('-test'):
-        return f'gs://cpg-{project}-test{suffix}'
+        return f'gs://cpg-{project}{suffix}'
     return f'gs://cpg-{project}-main{suffix}'
 
 
