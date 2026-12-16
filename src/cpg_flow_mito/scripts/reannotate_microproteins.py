@@ -27,8 +27,9 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
-from cpg_utils import config
 from loguru import logger
+
+from cpg_utils import config
 
 # the fields in each BCSQ entry, see bcftools csq documentation
 BCSQ_FIELDS = ['consequence', 'gene', 'transcript', 'biotype', 'strand', 'amino_acid_change', 'dna_change']

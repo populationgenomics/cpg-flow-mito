@@ -12,8 +12,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import jinja2
-from cpg_utils import to_path
 from loguru import logger
+
+from cpg_utils import to_path
 
 JINJA_TEMPLATE_DIR = Path(__file__).absolute().parent.parent / 'templates'
 

@@ -13,11 +13,10 @@ from cpg_flow import stage, targets, workflow
 from cpg_flow.metamist import get_metamist
 from cpg_flow.stage import StageInput, StageOutput
 from cpg_flow.targets import MultiCohort
-from cpg_utils import Path, config, hail_batch, to_path
-from metamist.graphql import query as metamist_query
-
 from cpg_flow_mito.jobs import annotations_update, bcftools, build_index, mito, picard, vep
 from cpg_flow_mito.utils import SG_ANALYSES_QUERY
+from cpg_utils import Path, config, hail_batch, to_path
+from metamist.graphql import query as metamist_query
 
 
 @cache
